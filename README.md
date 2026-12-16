@@ -30,7 +30,7 @@ https://www.youtube.com/watch?v=Ry1-lqtrcfY
 
 ## 評価版について
 
-評価を希望される方は、下の問い合わせ先までご連絡ください。非公開リポジトリへ評価用としてご招待し、配布パッケージ（zip）をダウンロードしていただけます。
+評価を希望される方は、下の問い合わせ先までご連絡ください。評価用の配布パッケージ（zip）を、お知らせいただいたメールアドレス宛てに Google ドライブで共有します。GitHub のアカウントは不要です。
 
 - 評価目的に限ってご利用いただけます（本番業務での利用、第三者への開示・再配布には別途契約が必要です）
 - 配布パッケージは展開後、`setup` → `start` の2つを実行するだけで起動します（Node.js は不要）
@@ -59,4 +59,4 @@ Copyright (c) 2026 Yuji Ishii. All rights reserved.
 
 OptiBuddy V2 turns a plain-language hearing sheet into a working optimization app (data converter, solver and result views), checks it automatically, and registers it — no formulas or code required. It runs on Google OR-Tools CP-SAT and SCIP by default (no CPLEX required). V1 remains public under the Business Source License 1.1 and receives security fixes only; new features go into V2. This repository is an overview only and contains no source code.
 
-Evaluation access to the private repository and the release package is available on request: optibuddy.contact@gmail.com (evaluation use only).
+An evaluation package is shared via Google Drive on request: optibuddy.contact@gmail.com (evaluation use only).
