@@ -6,7 +6,7 @@
 
 ## 操作動画（1分54秒）
 
-https://www.youtube.com/watch?v=Ry1-lqtrcfY
+[![操作動画（1分54秒）](https://img.youtube.com/vi/yAxRuZrJ4ps/maxresdefault.jpg)](https://www.youtube.com/watch?v=yAxRuZrJ4ps)
 
 イベント会場のブース枠に出店者を割り当てる業務を、ヒアリングシートの添付から登録し、計画を作るまでを実際の画面で紹介しています。
 
